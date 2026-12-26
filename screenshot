@@ -6,6 +6,8 @@ set -o pipefail
 : ${SSFORMATCMD:="date -Iseconds"}
 : ${SSEXT:=".png"}
 
+mkdir -p "${SSDIR}"
+
 case $1 in
 	screen)
 		grim "${SSDIR}/$($SSFORMATCMD)${SSEXT}"
