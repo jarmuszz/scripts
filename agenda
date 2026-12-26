@@ -1,2 +1,2 @@
 #!/bin/sh
-emacs --no-splash -mm --eval='(org-agenda "" "a")'
+emacs --no-splash -f org-agenda -T org-agenda
